@@ -1,0 +1,230 @@
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="CSS/actividades.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>proyecto pedagógico de aula</title>
+</head>
+
+<body>
+
+
+<!--------------------------------------------navegador------------------------------------------->
+<div class="barra">
+    <!-- Botón de regreso -->
+    <a href="index.html" >
+      <img src="img/atras2.png" alt="principal" class="atras">
+    </a>
+    <h2 class="tituloact">Actividades</h2>
+</div>
+<!---------------------------------------------fin navegador------------------------------------------------>
+
+
+<!--menu del contenido-->
+<main class="menu">
+
+
+<!----------------------------------------------galeria de imagenes----------------------------------------->
+    <!-- Contenedor de las imagenes-->
+<div class="container">
+
+  <!-- Imagenes principalesz grandes y los numeros-->
+  <div class="mySlides">
+    <div class="numbertext">1 / 5</div>
+      <img src="img/act1.jpeg" style="width:100%">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">2 / 5</div>
+      <img src="img/act2.jpeg" style="width:100%">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">3 / 5</div>
+      <img src="img/act3.jpeg" style="width:100%">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">4 / 5</div>
+      <img src="img/act4.jpeg" style="width:100%">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">5 / 5</div>
+      <img src="img/actividadcierre.jpeg" style="width:100%">
+  </div>
+
+  <!-- Botones laterales para darle click a la imagen siguiente o anterior -->
+  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+  <!-- Texto en la mkitad de las iamgenes -->
+  <div class="caption-container">
+    <p id="caption"></p>
+  </div>
+
+  <!-- Imagenes pequeñas en la parte inferior -->
+  <div class="row">
+    <div class="column">
+      <img class="demo cursor" src="img/act1.jpeg" style="width:100%" onclick="currentSlide(1)" alt="Actividad 1: Cantando y descubriendo Zipaquirá">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="img/act2.jpeg" style="width:100%" onclick="currentSlide(2)" alt="Actividad 2: Símbolos patrios de Zipaquirá">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="img/act3.jpeg" style="width:100%" onclick="currentSlide(3)" alt="Actividad 3: Un viaje por Zipaquirá">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="img/act4.jpeg" style="width:100%" onclick="currentSlide(4)" alt="Actividad 4: Conozcámonos mejor con nuestros sentidos">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="img/actividadcierre.jpeg" style="width:100%" onclick="currentSlide(5)" alt="Cierre">
+    </div>
+  </div>
+</div>
+
+<!--------------------------------------------------actividad 1----------------------------------------------------->
+<h2 class="tituloact1">Cantando y descubriendo zipaquirá</h2>
+<div class="cuadro1">
+  <img src="img/actividad1.jpeg" class="imgact1">
+  <p class="parrafoact1"> Se presentarán varios fragmentos de música campesina (ej: carranga) y se les hará una serie de preguntas como;
+     ¿Qué instrumentos escuchan? O ¿Cómo creen que se baila este tipo de música?, luego, se presentarán fragmentos de música Urbana
+      y los niños imitarán con las palmas y pies los ritmos de cada fragmento. : En grupos pequeños, los niños recibirán imágenes mezcladas 
+      (una finca, un cultivo, la Catedral de Sal, un parque, etc.) y deberán clasificarlas en dos partes: Zipaquirá Rural y Zipaquirá Urbana. 
+    Rara evaluar a los estudiantes Se realizará una serie de preguntas grupal e individual donde expongan sus conocimientos adquiridos durante 
+    la actividad sobre ¿Qué aprendieron de lo Rural y lo Urbano?, ¿Qué sonidos aprendieron a realizar?</p>
+</div>
+<!------------------------------------------------fin actividad 1---------------------------------------------------->
+
+
+
+<!--------------------------------------------------actividad 2----------------------------------------------------->
+<h2 class="tituloact2">Símbolos patrios de Zipaquirá</h2>
+<div class="cuadro2">
+    <img src="img/actividad2.jpeg" class="imgact2">
+    <p class="parrafoact2"> Se presentarán varios octavos de cartulina con la bandera de Zipaquirá y se les dará distintos materiales para 
+        que los estudiantes ubiquen según la explicación presentada, adicionalmente se les entregara un rompecabezas que contendrá la imagen 
+        del escudo y tendrán que resolverlo. Posteriormente se organizarán grupos de seis integrantes en los cuales los niños recibirán un
+         rompecabezas que contendrá la imagen del escudo de Zipaquirá y tendrán que organizarlo según la explicación realizada con antelación.
+        Finalemente se evaluaran a los estudiantes mediante serie de preguntas individuales donde los estudiantes expondrán 
+        los conocimientos adquiridos durante la actividad sobre ¿Qué significa cada color de la bandera?, ¿Qué elementos se pudieron observar 
+        en el escudo y cuál es su significado? ¿Qué frases del himno fueron explicadas?</p>
+</div>
+<!------------------------------------------------fin actividad 2---------------------------------------------------->
+
+
+
+<!--------------------------------------------------actividad 3----------------------------------------------------->
+<h2 class="tituloact3">Un viaje por Zipaquirá</h2>
+<div class="cuadro3">
+    <img src="img/actividad3.jpeg" class="imgact3">
+    <p class="parrafoact3"> Posteriormente a la explicación cada uno tendrá que dibujar algo representativo de cada uno de los lugares que 
+        se fueron explicando durante el primer momento, estos dibujos se realizaran en el pasaporte que se entregó al inicio de la cae y se
+         les ayudo a rellenar con sus datos. Durante el segundo momento, habrá unas bombas pegadas al tablero y en cada una de ellas habrá
+          una adivinanza sobre cada uno de los platos típicos de Zipaquirá, al azar se elegirán cuatro estudiantes para explotar la bomba y 
+          sacar el papel que está dentro, lo cual los demás estudiantes tendrán que descifrar de que comida se está hablando.
+        Se evaluara a los estudiantes mediante serie de preguntas grupal e individual donde expongan sus conocimientos
+         adquiridos durante la actividad sobre ¿Cuáles son los lugares más representativos de Zipaquirá?, ¿Cuáles son los platos típicos
+          de Zipaquirá?</p>
+</div>
+<!------------------------------------------------fin actividad 3---------------------------------------------------->
+
+
+
+<!--------------------------------------------------actividad 4----------------------------------------------------->
+<h2 class="tituloact4">Conozcámonos mejor con nuestros sentidos</h2>
+<div class="cuadro4">
+    <img src="img/actividad4.jpeg" class="imgact4">
+    <p class="parrafoact4"> Posteriormente a la explicación cada uno tendrá que dibujar algo representativo de cada uno de los lugares que 
+        se fueron explicando durante el primer momento, estos dibujos se realizaran en el pasaporte que se entregó al inicio de la cae y se
+         les ayudo a rellenar con sus datos. Durante el segundo momento, habrá unas bombas pegadas al tablero y en cada una de ellas habrá
+          una adivinanza sobre cada uno de los platos típicos de Zipaquirá, al azar se elegirán cuatro estudiantes para explotar la bomba y 
+          sacar el papel que está dentro, lo cual los demás estudiantes tendrán que descifrar de que comida se está hablando.
+        Se evaluara a los estudiantes mediante serie de preguntas grupal e individual donde expongan sus conocimientos
+         adquiridos durante la actividad sobre ¿Cuáles son los lugares más representativos de Zipaquirá?, ¿Cuáles son los platos típicos
+          de Zipaquirá?</p>
+</div>
+<!------------------------------------------------fin actividad ---------------------------------------------------->
+
+
+
+<!--------------------------------------------------cierre----------------------------------------------------->
+<h2 class="titulocierre">Última actividad de cierre</h2>
+<div class="cuadrocierre">
+    <img src="img/cierre.jpeg" class="imgcierre">
+    <p class="parrafocierre"> El ultimo día en el cual se tuvo dispuesto ir a compartir con los estudiantes del grado de primero de la
+        institución IEM Luis Orjuela se propuso no realizarles actividad con tema nuevo sino ya para finalizar el proceso formativo 
+        darles sus trabajos realizados durante cada actividad y compartir un rato con ellos viendo una pelicula y haciendo un compartir.
+    </p>
+</div>
+<!------------------------------------------------cierre---------------------------------------------------->
+
+
+</main>
+<!--fin del menu de contenido-->
+
+
+<!-------------------------------------------------Pie de página------------------------------------------->
+<footer>
+    <div class="iconos">
+      <a href="https://www.youtube.com/channel/UCa1n8OkISEc4ab6K6e_VkSg/featured" target="_blank"> <!--el target blank se usa paara indicar que el enlace se abra en una nueva pestaña-->
+        <img src="img/youtube.png" alt="youtube" >
+      </a>
+      <a href="https://colegiodelrosariozipaquira.edu.co/" target="_blank">
+        <img src="img/crz.png" alt="youtube" >
+      </a>
+      <a href="https://www.facebook.com/colrosariozip/" target="_blank">
+        <img src="img/facebook.png" alt="youtube">
+      </a>
+    </div>
+
+
+    <div class="derechosdeautor">
+      <p>© 2025 Proyecto Pedagógico de Aula — Todos los derechos reservados.</p>
+    </div>
+</footer>
+<!-------------------------------------------------Fin pie de página------------------------------------------->
+
+
+
+
+<!--parte de la galeria de fotos-->
+<script>
+    let slideIndex = 1;
+showSlides(slideIndex);
+
+// Next/previous controls
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+// Thumbnail image controls
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("demo");
+  let captionText = document.getElementById("caption");
+  if (n > slides.length) {slideIndex = 1}
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";
+  dots[slideIndex-1].className += " active";
+  captionText.innerHTML = dots[slideIndex-1].alt;
+}
+
+
+</script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+
+* {
+  box-sizing: border-box;
+}
+
+/*-- cuerpo de la pagina--*/
+body {
+  height: 2300px;
+  background-color: rgb(0, 0, 0);
+  padding: 20px; /*--espacio entre el contenido y el cuadro--*/
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+/*--barra--*/
+.barra{
+    width: 100%;
+    height: 60px;
+    background-color: #4ea5c2;;
+    display: flex;
+}
+
+/*--imnagen de la flecha de regreso--*/
+.atras{
+  max-width: 8%;
+  margin-top: 10px;
+  margin-left: 15px;
+}
+
+/*--efecto al pasar el cursor sobre el boton de atras--*/
+.atras:hover{
+  transform: scale(1.3); /*--hace que se agrande la imagen al pasar el cursor--*/
+}
+
+/*--menu del contenido--*/
+.menu{
+  width:100%;
+  height: 2000px;
+  background-color: rgb(0, 0, 0);
+  padding: 30px 30px;
+}
+
+
+/*titulo de musica*/
+.titulo1{
+    color: rgb(102, 128, 255);
+    font-size: 3em;
+}
+/*titulo de ¡qué es?*/
+.titulo2{
+    color: rgb(102, 169, 255); 
+}
+/*texto*/
+.texto3{
+    color:  rgb(255, 255, 255);
+}
+.titulo3{
+  color:rgb(121, 179, 255);
+}
+
+/*todos los titulos que tengan h1*/
+h1 {
+  font-size: 2em;
+  word-break: break-all;
+  color:#000000;
+}
+
+/*titulos que van dentro de las columnas*/
+h3{
+  font-size: 1.5em;
+  color: #000000;
+}
+
+/*parrafos*/
+p{
+  font-size: 1em;
+  text-align: justify;
+  color: rgb(0, 0, 0);
+}
+
+/*imagenes que van dentro de cada columna*/
+.imagen{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/*---------------------------------------------------------recuadros o columnas---------------------------*/
+.contenedor1 {
+  margin: 8px -16px;
+}
+
+/*--organización por filas (fila contenedora) y el espacio que hay entre columna y columna*/
+.contenedor,
+.contenedor1 > .columna {
+  padding: 8px;
+}
+
+/* estilo igual en todas laas columnas*/
+.columna {
+  float: left; /*--alineación una al aldo de la otra--*/
+  width: 25%;  /*espacio que ocupa cada columna a lo ancho*/
+}
+
+/* limpia los efectos visuales que puede causar el float, o que no se desordene */
+.contenedor1:after {
+  content: ""; /*espacio vacio*/
+  display: table; /*espacio adecuado*/
+  clear: both; /*limpia los efectos flotantes, basicamente cada columna ocupes us espacio*/
+}
+
+/* Contenedores*/
+.cuadro {
+  background-color: rgb(182, 187, 188);
+  padding: 10px;
+  height: 600px;
+  border-radius: 40px;
+}
+
+.cuadrogrande {
+  background-color:rgb(182, 187, 188);
+  padding: 10px;
+  height: 800px;
+  border-radius: 20px;
+}
+
+/* adapta los contenidos a pantallas medianas*/
+@media screen and (max-width: 900px) {
+  .columna {
+    width: 50%;
+  }
+}
+
+/* adapta los contenidos a pantallas pequeñas */
+@media screen and (max-width: 600px) {
+  .columna {
+    width: 100%;
+  }
+}
+
+/*-----------------------------------------------pie de pagina-----------------------------------------------*/
+footer{
+  background-color: #4ea5c2;;
+  height: 300px;
+  color: aliceblue;
+  text-align: center;
+  padding: 20px 0;
+}
+
+footer .iconos{
+  margin-top: 30px; 
+}
+
+footer .iconos img{
+  width: 50px;
+  margin: 50px;
+  transition: transform 0.3s; /*--efecto al pasar el cursor--*/
+}
+
+footer .iconos img:hover{
+  transform: scale(1.2); /*--aumenta el tamaño al pasar el cursor--*/
+}
+/*-----------------------------------------------fin pie de pagina-----------------------------------------------*/
